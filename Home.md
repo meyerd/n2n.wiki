@@ -10,3 +10,5 @@ Welcome to the n2n wiki!
 * forward secrecy
 * evaluate the usage of DTLS
 * evaluate support of gnutls and gnupg
+* purge pending_peers
+* look into lzo compression (seems to be mostly-implemented but is not functional)
