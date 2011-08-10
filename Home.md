@@ -6,7 +6,7 @@ Documentation of the new protocol version will be done here: https://github.com/
 
 ## New Cryptography Specification ##
 
-A new session key derivation based on the GCM (Galois-Counter-Mode) of AES will be implemented. Documentation is still to be done.
+Documentation of the new cryptography mechanisms can be found here: https://github.com/meyerd/n2n/blob/p2p_crypto/n2n_v2/CRYPTO
 
 ## Improvement Ideas ##
 
