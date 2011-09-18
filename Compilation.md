@@ -3,6 +3,7 @@ CMake is the preferred method for compiling n2n.
 
 ## Linux
 Generate makefiles with cmake:
+
     ~/n2n$ mkdir build
     ~/n2n$ cd build
     ~/n2n/build$ cmake --build ./ ../
