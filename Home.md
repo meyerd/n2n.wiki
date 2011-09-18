@@ -1,5 +1,5 @@
 Welcome to the n2n wiki!
-Some compilation instructions [here](Compilation)
+Some instructions for compiling can be found [here](wiki/Compilation).
 
 ## New Protocol Specification ##
 
