@@ -1,13 +1,9 @@
 Welcome to the n2n wiki!
 Some instructions for compiling can be found [here](wiki/Compilation).
 
-## New Protocol Specification ##
+## New Protocol and Cryptography Specifications ##
 
-Documentation of the new protocol version will be done here: https://github.com/meyerd/n2n/blob/p2p_crypto/n2n_v2/SPECIFICATION
-
-## New Cryptography Specification ##
-
-Documentation of the new cryptography mechanisms can be found here: https://github.com/meyerd/n2n/blob/p2p_crypto/n2n_v2/CRYPTO
+Documentation of the new protocol version will be done here: https://github.com/meyerd/n2n/tree/p2p_crypto/doc
 
 ## Improvement Ideas ##
 
