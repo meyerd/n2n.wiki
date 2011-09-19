@@ -47,7 +47,7 @@ Then use the generated `n2n.sln` for compilation.
 
 You will need the mingw32 cross compiler suite. Install it as for example described [here](http://www.mingw.org/wiki/LinuxCrossMinGW). If the installer script asks you whether it should use host libraries, answer `NO`.
 
-Customize the file `cmake/CMakeToolchainFileMingw32.cmake` for your compiler installation, then generate the makefiles like this (the compiler binary is expected to be installed in `$HOME/mingw32` and called ì686-mingw32` in this example):
+Customize the file `cmake/CMakeToolchainFileMingw32.cmake` for your compiler installation, then generate the makefiles like this (the compiler binary is expected to be installed in `$HOME/mingw32` and called `i686-mingw32` in this example):
 
     ~/n2n$ mkdir build
     ~/n2n$ cd build
