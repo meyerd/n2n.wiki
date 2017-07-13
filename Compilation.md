@@ -22,6 +22,41 @@ Generate makefiles with CMake:
     -- Build files have been written to: ~/n2n/build
     ~/n2n/build$ make
 
+## macOS
+
+Before build, you must install openssl library:
+
+    brew install openssl
+
+Generate makefiles:
+
+    ~/n2n$ mkdir build
+    ~/n2n$ cd build
+    ~/n2n/build$ cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl ../
+    -- The C compiler identification is AppleClang 8.1.0.8020042
+    -- The CXX compiler identification is AppleClang 8.1.0.8020042
+    -- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc
+    -- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc -- works
+    -- Detecting C compiler ABI info
+    -- Detecting C compiler ABI info - done
+    -- Detecting C compile features
+    -- Detecting C compile features - done
+    -- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++
+    -- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -- works
+    -- Detecting CXX compiler ABI info
+    -- Detecting CXX compiler ABI info - done
+    -- Detecting CXX compile features
+    -- Detecting CXX compile features - done
+    -- Found OpenSSL: /usr/local/opt/openssl/lib/libcrypto.dylib (found version "1.0.2l")
+    -- Configuring done
+    -- Generating done
+    -- Build files have been written to: ~/n2n/n2n_v2/build
+
+Generate Xcode project:
+
+    ~/n2n$ mkdir build
+    ~/n2n$ cd build
+    ~/n2n/build$ cmake -G "Xcode" -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl ../
 
 ## Win32
 Use the CMake GUI for creating the Visual Studio Project files or use the command line:
