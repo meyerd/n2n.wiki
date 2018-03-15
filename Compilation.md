@@ -149,3 +149,33 @@ Then build the executables with make:
     Linking C executable test.exe
     [100%] Built target test
    
+## Cross compiling on Ubuntu for Windows
+```shell
+# install mingw
+sudo apt-get install g++-mingw-w64 gcc-mingw-w64 mingw-w64
+# edit cmake file
+vim n2n_v2/cmake/CMakeToolchainFileMingw32.cmake
+# TOOD: do as above `Cross compiling on Linux for Win32`
+```
+`n2n_v2/cmake/CMakeToolchainFileMingw32.cmake` content:
+```cmake
+# the name of the target operating system
+SET(CMAKE_SYSTEM_NAME Windows)
+
+# which compilers to use for C and C++
+# SET(CMAKE_C_COMPILER i686-mingw32-gcc)
+SET(CMAKE_C_COMPILER i686-w64-mingw32-gcc)
+# SET(CMAKE_CXX_COMPILER i686-mingw32-g++)
+SET(CMAKE_CXX_COMPILER i686-w64-mingw32-g++)
+
+# here is the target environment located
+# SET(CMAKE_FIND_ROOT_PATH ${HOME}/win_n2n/mingw32/)
+SET(CMAKE_FIND_ROOT_PATH /usr/bin/)
+
+# adjust the default behaviour of the FIND_XXX() commands:
+# search headers and libraries in the target environment, search 
+# programs in the host environment
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+```
