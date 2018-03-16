@@ -34,6 +34,6 @@ ipconfig
 ```
 # you can join a private network with your friends by:
 1. same `-l` parameter, connect to same a supernode
-2. same `-c` and `-k` parameters, you can understand as "open same a look with the same key"
+2. same `-c` and `-k` parameters, you can understand as "open same a lock with the same key"
 3. difference `-a` parameter, also difference `-m` parameter if you specified
 4. difference `-d` parameter with your local existed network interface card
