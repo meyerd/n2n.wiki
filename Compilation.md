@@ -6,7 +6,7 @@ Generate makefiles with CMake:
 
     ~/n2n$ mkdir build
     ~/n2n$ cd build
-    ~/n2n/build$ cmake --build ./ ../
+    ~/n2n/build$ cmake -build ./ ../
     -- The C compiler identification is GNU
     -- The CXX compiler identification is GNU
     -- Check for working C compiler: gcc
