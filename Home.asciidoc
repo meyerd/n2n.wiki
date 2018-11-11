@@ -1,9 +1,12 @@
+```
 # ### ### Compilation
 CMake is the preferred method for compiling n2n.
 
+```
 Linux
 Generate makefiles with CMake:
 
+```
 ~/n2n$ mkdir build
 ~/n2n$ cd build
 ~/n2n/build$ cmake -build ./ ../
@@ -21,9 +24,11 @@ Generate makefiles with CMake:
 -- Generating done
 -- Build files have been written to: ~/n2n/build
 ~/n2n/build$ make
+```
 macOS
 Before build, you must install openssl library:
 
+```
 brew install openssl
 Generate makefiles:
 
@@ -48,14 +53,18 @@ Generate makefiles:
 -- Configuring done
 -- Generating done
 -- Build files have been written to: ~/n2n/n2n_v2/build
+```
 Generate Xcode project:
 
+```
 ~/n2n$ mkdir build
 ~/n2n$ cd build
 ~/n2n/build$ cmake -G "Xcode" -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl ../
+```
 Win32
 Use the CMake GUI for creating the Visual Studio Project files or use the command line:
 
+```
 C:\n2n> mkdir build
 C:\n2n> cd build
 C:\n2n\build> cmake -G "Visual Studio 10" --build .\ ..\
@@ -70,6 +79,7 @@ C:\n2n\build> cmake -G "Visual Studio 10" --build .\ ..\
 -- Configuring done
 -- Generating done
 -- Build files have been written to: C:/n2n/build
+```
 Then use the generated n2n.sln for compilation.
 
 Cross compiling on Linux for Win32
@@ -77,6 +87,7 @@ You will need the mingw32 cross compiler suite. Install it as for example descri
 
 Customize the file cmake/CMakeToolchainFileMingw32.cmake for your compiler installation, then generate the makefiles like this (the compiler binary is expected to be installed in $HOME/mingw32 and called i686-mingw32 in this example):
 
+```
 ~/n2n$ mkdir build
 ~/n2n$ cd build
 ~/n2n/build$ export PATH="$PATH:$HOME/mingw32/bin"
@@ -94,8 +105,10 @@ Customize the file cmake/CMakeToolchainFileMingw32.cmake for your compiler insta
 -- Configuring done
 -- Generating done
 -- Build files have been written to: ~/n2n/build
+```
 Then build the executables with make:
 
+```
 ~/n2n/build$ make
 Scanning dependencies of target n2n_win32
 [  4%] Building C object win32/CMakeFiles/n2n_win32.dir/getopt1.c.obj
@@ -140,13 +153,20 @@ Scanning dependencies of target test
 [100%] Building C object CMakeFiles/test.dir/test.c.obj
 Linking C executable test.exe
 [100%] Built target test
+```
 Cross compiling on Ubuntu for Windows
 # install mingw
+```
 sudo apt-get install g++-mingw-w64 gcc-mingw-w64 mingw-w64
+```
 # edit cmake file
+```
 vim n2n_v2/cmake/CMakeToolchainFileMingw32.cmake
-# TOOD: do as above `Cross compiling on Linux for Win32`
+```
+# TODO: do as above `Cross compiling on Linux for Win32`
+
 n2n_v2/cmake/CMakeToolchainFileMingw32.cmake content:
+```
 
 # the name of the target operating system
 SET(CMAKE_SYSTEM_NAME Windows)
@@ -167,3 +187,4 @@ SET(CMAKE_FIND_ROOT_PATH /usr/bin/)
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+```
