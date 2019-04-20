@@ -11,7 +11,6 @@ supernode -l 5566
 ```
 ## edge
 ```shell
-# if your os is windows, you should download [openvpn](https://openvpn.net) and install it, it will install `TAP-Windows` which can create `virtual network interface card`(n2n edge need it).
 # view edge help info
 edge --help
 # connect to a supernode example
@@ -22,6 +21,11 @@ ifconfig
 # windows
 ipconfig
 ```
+
+**notice**:
+- if your os is windows, you should download [openvpn](https://openvpn.net/) and install it, it will install `TAP-Windows` which can create `virtual network interface card`(n2n edge need it). but, you can only install TAP-Windows.
+- `openvpn` or `TAP-Windows` download page: https://build.openvpn.net/downloads/releases/
+
 `edge` parameters' explain:
 ```
 -d <tun device> # name of virtual network interface card
